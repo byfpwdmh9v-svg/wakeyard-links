@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.thewakeyard.app",
+      "sha256_cert_fingerprints": [
+        "6B:A5:42:E6:0F:0C:44:25:F4:FB:EA:DD:E7:DC:05:4D:C0:22:60:59:BE:D8:07:0E:A3:79:70:E9:9D:A3:3C:05",
+        "F8:B1:07:23:05:CC:F5:E3:83:E5:AC:A9:C1:59:6F:E6:5A:AB:C0:18:9E:99:2B:09:08:17:77:FE:4A:CC:66:6B",
+        "E3:62:70:5F:CF:6F:17:A1:0B:7D:60:BA:A7:80:F3:7A:70:1B:09:93:99:94:35:65:F2:6D:12:E3:34:66:71:1F"
+      ]
+    }
+  }
+]
