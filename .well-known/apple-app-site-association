@@ -1,0 +1,7 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["RLQ8AVT7DT.com.thewakeyard.app"], "components": [{ "/": "/c/*" }, { "/": "/c" }] }
+    ]
+  }
+}
